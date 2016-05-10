@@ -2,7 +2,7 @@ This guide is responsible of getting you through the dev environment of survey d
 
 ## Instructions
 
-* Prepare npm environment
+### Prepare npm environment
 
 It's been recommended nvm to be used since it's a very quick and handy way to change between npm versions.
 
@@ -19,7 +19,7 @@ nvm install 4.0
 nvm alias default v4.0
 ```
 
-* Global npm prerequisites
+### Global npm prerequisites
 
 A few libraries are needed to be installed on npm globally
 
@@ -27,12 +27,12 @@ A few libraries are needed to be installed on npm globally
 npm -g install jspm phantomjs http-server
 ```
 
-** [jspm] (http://jspm.io/): is a package manager, needed for installing all the es6 libraries
-** [phantomjs] (http://phantomjs.org/): is a headless WebKit scriptable with a JavaScript API.
-** [http-server] (https://www.npmjs.com/package/http-server): is a simple, zero-configuration command-line http server.
+* [jspm] (http://jspm.io/): is a package manager, needed for installing all the es6 libraries
+* [phantomjs] (http://phantomjs.org/): is a headless WebKit scriptable with a JavaScript API.
+* [http-server] (https://www.npmjs.com/package/http-server): is a simple, zero-configuration command-line http server.
 
 
-* Clone the SD repo and install all the libs
+### Clone the SD repo and install all the libs
 
 ```
 git clone git@github.com:edina/survey-designer.git
