@@ -41,4 +41,10 @@ npm install
 jspm install
 ```
 
+### Create SD configuration
 
+```
+cp cfg.js.example cfg.js
+```
+
+The fields 
