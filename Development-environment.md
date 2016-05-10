@@ -27,9 +27,9 @@ A few libraries are needed to be installed on npm globally
 npm -g install jspm phantomjs http-server
 ```
 
-[jspm] (http://jspm.io/): is a package manager, needed for installing all the es6 libraries
-[phantomjs] (http://phantomjs.org/): is a headless WebKit scriptable with a JavaScript API.
-[http-server] (https://www.npmjs.com/package/http-server): is a simple, zero-configuration command-line http server.
+** [jspm] (http://jspm.io/): is a package manager, needed for installing all the es6 libraries
+** [phantomjs] (http://phantomjs.org/): is a headless WebKit scriptable with a JavaScript API.
+** [http-server] (https://www.npmjs.com/package/http-server): is a simple, zero-configuration command-line http server.
 
 
 * Clone the SD repo and install all the libs
