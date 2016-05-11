@@ -1,6 +1,6 @@
 This guide outlines the setting up of the Survey Designer development environment.
 
-## Prepare npm environment
+### Prepare npm environment
 
 Note: using nvm is recommended as a convenient tool to switch between npm versions.
 
@@ -17,7 +17,7 @@ $ nvm install 4.0
 $ nvm alias default v4.0
 ```
 
-## Global npm prerequisites
+### Global npm prerequisites
 
 A few libraries are needed to be installed on npm globally
 
@@ -30,7 +30,7 @@ $ npm -g install jspm phantomjs http-server
 * [http-server] (https://www.npmjs.com/package/http-server): is a simple, zero-configuration command-line http server.
 
 
-## Clone the SD repo and install all the libs
+### Clone the SD repo and install all the libs
 
 ```
 $ git clone git@github.com:edina/survey-designer.git
@@ -39,7 +39,7 @@ $ npm install
 $ jspm install
 ```
 
-## Create SD configuration
+### Create SD configuration
 
 ```
 $ cp cfg.js.example cfg.js
@@ -94,5 +94,9 @@ For running tests you need to make sure that jspm mode is remote.
 ```
 jspm setmode remote
 ```
-For some unknown reason phantomjs cannot pick up the local libs for running the tests. They need to be added as cdn libs.
+For some unknown reason phantomjs cannot pick up the local libs for running the tests. They need to be added as cdn libs. The command for running the tests is:
+
+```
+npm run test
+```
 
