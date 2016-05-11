@@ -62,6 +62,6 @@ $ jspm dl-loader --latest
 Finally, if the update command does not work for updating libraries, then try to reinstall the library. For example, if there was an issue of updating the pcapi.js:
 
 ```
-jspm uninstall npm:pcapi
-jspm install npm:pcapi
+$ jspm uninstall npm:pcapi
+$ jspm install npm:pcapi
 ```
