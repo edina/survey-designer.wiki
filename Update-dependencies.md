@@ -1,1 +1,1 @@
-A guide for updating jspm and npm dependencies.
+A guide for updating jspm and npm dependencies. NPM is a package manager responsible for installing the libraries that are used for running all the [procedures](https://github.com/edina/survey-designer/blob/master/package.json#L6-L13) such as lint, release, validate.
