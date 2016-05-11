@@ -15,3 +15,4 @@ npm update
 
 ### JSPM
 
+JSPM is responsible for loading all the [dependencies](https://github.com/edina/survey-designer/blob/master/package.json#L45-L64) of the actual application.
