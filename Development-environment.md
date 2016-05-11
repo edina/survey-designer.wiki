@@ -47,4 +47,34 @@ jspm install
 cp cfg.js.example cfg.js
 ```
 
-The fields 
+The content of it is:
+
+```
+var cfg = {
+        "baseurl": "<pcapi domain>",
+        "pcapianonymous": "<anon user id",
+        "userid": "00000000-0000-0000-0000-000000000000",
+        "version": "<version>",
+        "options": [
+            "text",
+            "range",
+            "textarea",
+            "checkbox",
+            "radio",
+            "select",
+            "image",
+            "audio",
+            "warning",
+            "gps",
+            "help",
+            "dtree"
+        ]
+};
+```
+
+The fields that need to be filled in are:
+* baseurl: which is the domain that pcapi is served
+* pcapianonymous: is COBWEB specific and is the unique id of the public user
+* version: is the version number of the pcapi, it can be empty string, in this case the url won't have the version number and the pcapi keyword
+* userid: is the uuid of the logged in users. In case of COBWEB the uuid is the same and the authentication system is the one responsible to store the data on the right place.
+* options: are the fields that SD can generate. gps and help have not been implemented yet.
