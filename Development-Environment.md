@@ -10,7 +10,7 @@ sudo apt-get -y install build-essential libssl-dev curl git libfontconfig
 curl https://raw.githubusercontent.com/creationix/nvm/v0.25.0/install.sh | bash
 ```
 
-Next step is to exit and login into the user where nvm was installed in order the env to be picked up. Now, the npm environment should be configured. Node v4.0 is recommended which is compatible with ES6:
+Logout/login user for the environment for the npm environment to be configured. Node v4.0 is recommended which is compatible with ES6:
 
 ```
 nvm install 4.0
@@ -45,7 +45,7 @@ jspm install
 cp cfg.js.example cfg.js
 ```
 
-The content of it is:
+An example of the structure is:
 
 ```
 var cfg = {
@@ -76,7 +76,6 @@ The fields that need to be filled in are:
 * **version**: is the version number of the pcapi, it can be empty string, in this case the url won't have the version number and the pcapi keyword
 * **userid**: is the uuid of the logged in users. In case of COBWEB the uuid is the same and the authentication system is the one responsible to store the data on the right place.
 * **options**: are the fields that SD can generate. gps and help have not been implemented yet.
-
 
 ## Run the server
 
