@@ -4,7 +4,7 @@ NPM is a package manager responsible for installing the libraries that are used 
 
 JSPM is a browser manager responsible for installing es6 libraries or es5 libraries imported in an es6 way and converting the code to es5 on the fly. There are 3 ways of compiling the code (traceur, babel, typescript). In the development of Survey Designer, the traceur compiler has been selected. 
 
-### NPM
+## NPM
 
 2 basic commands are needed to be known. The way to install and update the [packages](https://github.com/edina/survey-designer/blob/master/package.json#L29-L43) that are involved on this project.
 
@@ -13,7 +13,9 @@ npm install
 npm update
 ```
 
-### JSPM
+## JSPM
+
+### Installation
 
 JSPM is responsible for loading all the [dependencies](https://github.com/edina/survey-designer/blob/master/package.json#L45-L64) of the actual application.
 
@@ -44,6 +46,17 @@ Every time that the libraries are updated or new ones are installed the config.j
 
 ```
 jspm setmode remote
+```
+
+### Update
+According to jspm documentation the way to update existing libraries is:
+```
+jspm update
+```
+
+If you need to update the compiler then:
+```
+jspm dl-loader --latest
 ```
 
 Finally, if the update command doesn't work for updating libraries, then try to uninstall and install the library. For example, there was an issue of updating the pcapi.js, so what had to happen is:
