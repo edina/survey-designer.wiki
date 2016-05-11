@@ -5,16 +5,16 @@ This guide outlines the setting up of the Survey Designer development environmen
 Note: using nvm is recommended as a convenient tool to switch between npm versions.
 
 ```
-sudo apt-get update
-sudo apt-get -y install build-essential libssl-dev curl git libfontconfig
-curl https://raw.githubusercontent.com/creationix/nvm/v0.25.0/install.sh | bash
+$ sudo apt-get update
+$ sudo apt-get -y install build-essential libssl-dev curl git libfontconfig
+$ curl https://raw.githubusercontent.com/creationix/nvm/v0.25.0/install.sh | bash
 ```
 
 Logout/login user for the environment for the npm environment to be configured. Node v4.0 is recommended which is compatible with ES6:
 
 ```
-nvm install 4.0
-nvm alias default v4.0
+$ nvm install 4.0
+$ nvm alias default v4.0
 ```
 
 ## Global npm prerequisites
@@ -22,7 +22,7 @@ nvm alias default v4.0
 A few libraries are needed to be installed on npm globally
 
 ```
-npm -g install jspm phantomjs http-server
+$ npm -g install jspm phantomjs http-server
 ```
 
 * [jspm] (http://jspm.io/): is a package manager, needed for installing all the es6 libraries
@@ -33,16 +33,16 @@ npm -g install jspm phantomjs http-server
 ## Clone the SD repo and install all the libs
 
 ```
-git clone git@github.com:edina/survey-designer.git
-cd survey-designer
-npm install
-jspm install
+$ git clone git@github.com:edina/survey-designer.git
+$ cd survey-designer
+$ npm install
+$ jspm install
 ```
 
 ## Create SD configuration
 
 ```
-cp cfg.js.example cfg.js
+$ cp cfg.js.example cfg.js
 ```
 
 An example of the structure is:
