@@ -26,10 +26,9 @@ jspm install
 For installing a new library, it could be installed either through npm or github:
 
 ```
-jspm install npm:lodash-node
-jspm install github:components/jquery
+jspm install npm:pcapi
 jspm install jquery
-jspm install myname=npm:underscore
+jspm install github:twbs/bootstrap@^3.3.4
 ```
 
 Every time that the libraries are updated or new ones are installed the config.js is being generated which is the configuration file that defines of where each dependency is located. **Make sure that the mode of the jspm is remote when config.js is pushed to github, otherwise travis will fail.**
