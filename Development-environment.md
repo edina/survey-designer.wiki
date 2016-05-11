@@ -78,3 +78,14 @@ The fields that need to be filled in are:
 * **version**: is the version number of the pcapi, it can be empty string, in this case the url won't have the version number and the pcapi keyword
 * **userid**: is the uuid of the logged in users. In case of COBWEB the uuid is the same and the authentication system is the one responsible to store the data on the right place.
 * **options**: are the fields that SD can generate. gps and help have not been implemented yet.
+
+
+### Run the server
+
+Final step is to run the server and check the application on the browser.
+
+```
+http-server
+```
+
+The application can be accessed by this url [http://localhost:8080/#survey-designer](http://localhost:8080/#survey-designer)
