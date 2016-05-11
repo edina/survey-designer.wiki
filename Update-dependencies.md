@@ -33,3 +33,14 @@ jspm install myname=npm:underscore
 ```
 
 Every time that the libraries are updated or new ones are installed the config.js is being generated which is the configuration file that defines of where each dependency is located. **Make sure that the mode of the jspm is remote when config.js is pushed to github, otherwise travis will fail.**
+
+```
+jspm setmode remote
+```
+
+Finally, if the update command doesn't work for updating libraries, then try to uninstall and install the library. For example, there was an issue of updating the pcapi.js, so what had to happen is:
+
+```
+jspm uninstall npm:pcapi
+jspm install npm:pcapi
+```
