@@ -25,14 +25,18 @@ jspm install
 
 For installing a new library, it could be installed either through npm or github:
 
+* install pcapi through npm:
 ```
-#install pcapi through npm:
 jspm install npm:pcapi
+```
 
-#install jquery through jspm:
+* install jquery through jspm:
+```
 jspm install jquery 
+```
 
-#install bootstrap through github:
+* install bootstrap through github:
+```
 jspm install github:twbs/bootstrap@^3.3.4 
 ```
 
