@@ -16,3 +16,20 @@ npm update
 ### JSPM
 
 JSPM is responsible for loading all the [dependencies](https://github.com/edina/survey-designer/blob/master/package.json#L45-L64) of the actual application.
+
+For installing all the jspm dependencies the cmd below needs to be run:
+
+```
+jspm install
+```
+
+For installing a new library, it could be installed either through npm or github:
+
+```
+jspm install npm:lodash-node
+jspm install github:components/jquery
+jspm install jquery
+jspm install myname=npm:underscore
+```
+
+Every time that the libraries are updated or new ones are installed the config.js is being generated which is the configuration file that defines of where each dependency is located. **Make sure that the mode of the jspm is remote when config.js is pushed to github, otherwise travis will fail.**
