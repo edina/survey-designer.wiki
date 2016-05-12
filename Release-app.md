@@ -1,0 +1,1 @@
+This guide is for releasing a new version of Survey Designer. The release procedure is based on 
