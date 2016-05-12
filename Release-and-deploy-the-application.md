@@ -1,4 +1,4 @@
-## Release guide
+### Release guide
 
 This guide is for releasing a new version of Survey Designer. The release procedure is based on [release-it](https://www.npmjs.com/package/release-it) library. There's a configuration file, [.release.json](https://github.com/edina/survey-designer/blob/master/.release.json), for defining which files need to be incremented and how. 
 
@@ -25,7 +25,7 @@ npm run release -- minor
 npm run release -- major
 ```
 
-## Deployment Instructions:
+### Deployment Instructions:
 
 * Create the dist files by bundling them or checkout the version you want to deploy
 ```
