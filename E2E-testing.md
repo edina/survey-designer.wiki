@@ -1,0 +1,1 @@
+This guide is for getting through the end to end testing that takes place on Survey Designer
