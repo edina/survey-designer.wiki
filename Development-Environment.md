@@ -87,16 +87,3 @@ $ http-server
 
 The application can be accessed by this url [http://localhost:8080/#survey-designer](http://localhost:8080/#survey-designer)
 
-### Run Unit Tests
-
-For running tests you need to make sure that jspm mode is remote. 
-
-```
-$ jspm setmode remote
-```
-For some unknown reason phantomjs cannot pick up the local libs for running the tests. They need to be added as cdn libs. The command for running the tests is:
-
-```
-$ npm run test
-```
-
