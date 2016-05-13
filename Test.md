@@ -6,7 +6,7 @@ For some unknown reason phantomjs cannot pick up the local libs for running the 
 $ jspm setmode remote
 ```
 
-Then run tests
+Then run tests:
 
 ```
 $ npm run test
