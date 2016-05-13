@@ -14,7 +14,7 @@ $ npm run test
 
 ### E2E Tests
 
-To run end to end tests download and start [selenium](http://nightwatchjs.org/guide) server, then run the tests:
+To run end to end tests download and start [selenium](http://nightwatchjs.org/guide) server, then run tests:
 ```
-./nightwatch --test test/e2e/surveyDesigner/create_survey.js
+$ ./nightwatch --test test/e2e/surveyDesigner/create_survey.js
 ```
