@@ -50,7 +50,6 @@ An example of the structure is:
 ```
 var cfg = {
         "baseurl": "<pcapi domain>",
-        "pcapianonymous": "<anon user id",
         "userid": "00000000-0000-0000-0000-000000000000",
         "version": "<version>",
         "options": [
