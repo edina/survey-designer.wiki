@@ -1,5 +1,3 @@
-## Release guide
-
 This guide outlines the Survey Designer release procedure. 
 
 ### Config
