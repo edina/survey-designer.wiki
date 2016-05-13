@@ -1,11 +1,12 @@
 ### Unit Tests
 
-For running tests you need to make sure that jspm mode is remote. 
+For some unknown reason phantomjs cannot pick up the local libs for running the tests. They need to be added as cdn libs. As a work around, ensure that jspm mode is remote. 
 
 ```
 $ jspm setmode remote
 ```
-For some unknown reason phantomjs cannot pick up the local libs for running the tests. They need to be added as cdn libs. The command for running the tests is:
+
+Then run tests
 
 ```
 $ npm run test
