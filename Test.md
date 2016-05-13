@@ -1,6 +1,6 @@
 ### Unit Tests
 
-For some unknown reason phantomjs cannot pick up the local libs for running the tests. They need to be added as cdn libs. As a work around, ensure that jspm mode is remote. 
+For some unknown reason phantomjs cannot pick up the local libs for running the tests. They need to be added as cdn libs. As a workaround, ensure that jspm mode is remote. 
 
 ```
 $ jspm setmode remote
