@@ -39,7 +39,7 @@ $ npm install
 $ jspm install
 ```
 
-### Create SD configuration
+### Create SD Configuration
 
 ```
 $ cp cfg.js.example cfg.js
@@ -77,26 +77,26 @@ The fields that need to be filled in are:
 * **userid**: is the uuid of the logged in users. In case of COBWEB the uuid is the same and the authentication system is the one responsible to store the data on the right place.
 * **options**: are the fields that SD can generate. gps and help have not been implemented yet.
 
-### Run the server
+### Run Server
 
 Final step is to run the server and check the application on the browser.
 
 ```
-http-server
+$ http-server
 ```
 
 The application can be accessed by this url [http://localhost:8080/#survey-designer](http://localhost:8080/#survey-designer)
 
-### Run tests
+### Run Unit Tests
 
 For running tests you need to make sure that jspm mode is remote. 
 
 ```
-jspm setmode remote
+$ jspm setmode remote
 ```
 For some unknown reason phantomjs cannot pick up the local libs for running the tests. They need to be added as cdn libs. The command for running the tests is:
 
 ```
-npm run test
+$ npm run test
 ```
 
