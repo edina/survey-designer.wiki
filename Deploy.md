@@ -21,7 +21,7 @@ $ npm run release -- major
 
 ### Deploy:
 
-* Create the dist files by bundling them
+Create the dist files by bundling them
 ```
 $ npm run bundle
 ```
