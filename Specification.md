@@ -100,7 +100,7 @@ It is responsible for configuring all the fields that are part of this survey.
 
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
-| [fields]() | array | true | an array of fields |
+| [fields](#field) | array | true | an array of fields |
 
 Example:
 ```
@@ -111,4 +111,99 @@ Example:
 
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
+| id | string | true | |
+| type | string | true | values: text, textarea, radio, checkbox, select, image, dtree, audio, warning |
+| label | string | true | question of the survey |
+| required | boolean | true | required or not field |
+| persistent | boolean | true | use previous values as default ones |
+| properties | object | true | |
 
+Example:
+```
+{
+    "id": "text-1",
+    "type": "text",
+    "label": "1. Date of survey",
+    "required": true,
+    "persistent": true,
+    "properties": {
+    }
+```
+
+### Property
+
+Each field needs some extra properties that are different depending on the field type.
+| Name | Type | Mandatory | Notes |
+| :---- | :---- | :---- | :---- |
+| other | boolean | true | Used by radio, checkbox. For having extra option other that is editable |
+| options | array | true | It applies for checkbox, radio, select and it's the options for them  |
+| filename | string | true | It's used by decion-tree field |
+| step | integer | true | It's used by range |
+| min | integer | true | It's used by range |
+| max | integer | true | It's used by range |
+| prefix | string | false | It's used by text and is the default base name for records |
+| placeholder | string | false | Used by text and textarea |
+| max-chars | integer | false | Used by text, limitation of chars on the field |
+
+Examples:
+
+Text:
+```
+"properties": {
+    "prefix": "record",
+    "placeholder": "Place default text here (if any)",
+    "max-chars": "30"
+}
+```
+Radio:
+```
+"properties": {
+	"other": true,
+	"visibility": {
+		"id": "radio-2",
+		"rule": "equal",
+		"answers": ["No"]
+	},
+	"options": [{
+		"value": "Street",
+		"image": {
+			"src": "5a.jpg"
+		}
+	}, {
+		"value": "Garden",
+		"image": {
+			"src": "5b.jpg"
+		}
+	}, {
+		"value": "School",
+		"image": {
+			"src": "5c.jpg"
+		}
+	}, {
+		"value": "Park",
+		"image": {
+			"src": "5d.jpg"
+		}
+	}, {
+		"value": "Open Field",
+		"image": {
+			"src": "5e.jpg"
+		}
+	}, {
+		"value": "Hedge",
+		"image": {
+			"src": "5f.jpg"
+		}
+	}, {
+		"value": "Woodland edge",
+		"image": {
+			"src": "5g.jpg"
+		}
+	}, {
+		"value": "Inside Woodland",
+		"image": {
+			"src": "5h.jpg"
+		}
+	}]
+}
+```
