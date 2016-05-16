@@ -146,7 +146,7 @@ Each field needs some extra properties that are different depending on the field
 | prefix | string | false | Text |It is the default base name for records |
 | placeholder | string | false | Text, Textarea | |
 | max-chars | integer | false | Text | Limitation of chars on the field |
-| visibility | object | false | By all | Make this field visible when a previous answer has been selected. |
+| [visibility](#visibility) | object | false | By all | Make this field visible when a previous answer has been selected. |
 | blur-threshold | integer | false | Image | |
 | los | boolean | false | Image |  |
 | multi-image | boolean | false | Image |  |
@@ -313,3 +313,22 @@ Decision Tree
 }
 ```
 
+### Visibility
+It defines that the field that includes visibility object is hidden and it becomes visible only when a certain options is selected. The fields that can be selected are Range, Checkbox, Radio, Select. The comparators are:
+* equal
+* notEqual
+* greaterThan
+* smallerThan
+
+Any field can be hidden.
+
+Example:
+```
+"visibility": {
+    "id": "radio-2",
+    "rule": "equal",
+    "answers": ["No"]
+}
+```
+which is translated to:
+The field that includes this visibility rule is hidden until the time that the user selects option No on field radio-2.
