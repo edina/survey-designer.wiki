@@ -39,20 +39,19 @@ $ npm install
 $ jspm install
 ```
 
-### Create SD Configuration
+### SD Configuration
+
+The SD configuration already exists in config/env.json
 
 ```
-$ cp cfg.js.example cfg.js
-```
-
-An example of the structure is:
-
-```
-var cfg = {
-        "baseurl": "<pcapi domain>",
-        "userid": "00000000-0000-0000-0000-000000000000",
-        "version": "<version>",
-        "options": [
+{
+    "development": {
+        "PCAPI": {
+            "baseurl": "http://localhost:8080",
+            "userid": "00000000-0000-0000-0000-000000000000",
+            "version": ""
+        },
+        "fields": [
             "text",
             "range",
             "textarea",
@@ -62,18 +61,36 @@ var cfg = {
             "image",
             "audio",
             "warning",
-            "gps",
-            "help",
             "dtree"
         ]
-};
+    },
+    "production": {
+        "PCAPI": {
+            "baseurl": "",
+            "userid": "00000000-0000-0000-0000-000000000000",
+            "version": "1.3"
+        },
+        "fields": [
+            "text",
+            "range",
+            "textarea",
+            "checkbox",
+            "radio",
+            "select",
+            "image",
+            "audio",
+            "warning",
+            "dtree"
+        ]
+    }
+}
 ```
 
 The fields that need to be filled in are:
 * **baseurl**: which is the domain that pcapi is served
 * **version**: is the version number of the pcapi, it can be empty string, in this case the url won't have the version number and the pcapi keyword
 * **userid**: is the uuid of the logged in users. In case of COBWEB the uuid is the same and the authentication system is the one responsible to store the data on the right place.
-* **options**: are the fields that SD can generate. gps and help have not been implemented yet.
+* **fields**: are the fields that SD can generate. gps and help have not been implemented yet.
 
 ### Run Server
 
