@@ -147,7 +147,7 @@ Each field needs some extra properties that are different depending on the field
 | placeholder | string | false | Text, Textarea | |
 | max-chars | integer | false | Text | Limitation of chars on the field |
 | [visibility](#visibility) | object | false | By all | Make this field visible when a previous answer has been selected. |
-| blur-threshold | integer | false | Image | |
+| blur | integer | false | Image | 0-9999 |
 | los | boolean | false | Image |  |
 | multi-image | boolean | false | Image |  |
 
@@ -294,7 +294,7 @@ Image
 "properties": {
     "los": false,
     "multi-image": true,
-
+    "blur": 100
 }
 ```
 
