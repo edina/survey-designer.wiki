@@ -5,4 +5,7 @@ This is the Survey Format that is compliant with COBWEB and Crowd Survey project
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
 | title | string | true | The title of the form |
-| geoms | array | true | An object that includes an array of strings that correspond |
+| geoms | array | true |  |
+| recordLayout | object | false | |
+| layout | object | false | |
+| fields | object | true | |
