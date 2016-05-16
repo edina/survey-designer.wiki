@@ -157,6 +157,22 @@ Text:
     "max-chars": "30"
 }
 ```
+
+Textarea:
+```
+
+```
+
+Range: 
+```
+"properties": {
+    "step": "0.1",
+    "min": "0",
+    "max": "10"
+}
+```
+
+
 Radio:
 ```
 "properties": {
@@ -209,3 +225,75 @@ Radio:
 	}]
 }
 ```
+
+Checkbox:
+```
+"properties": {
+	"other": false,
+	"options": [{
+		"value": "Brown leaf edges",
+		"image": {
+			"src": "15a.png"
+		}
+	}, {
+		"value": "Brown spots",
+		"image": {
+			"src": "15b.png"
+		}
+	}, {
+		"value": "Leaves all brown",
+		"image": {
+			"src": "15c.png"
+		}
+	}, {
+		"value": "None",
+		"image": {
+			"src": "15d.png"
+		}
+	}]
+}
+```
+
+Select:
+```
+"properties": {
+	"options": [{
+		"value": "Alder"
+	}, {
+		"value": "Ash"
+	}, {
+		"value": "Beech"
+	}, {
+		"value": "Birch"
+	}, {
+		"value": "Cherry"
+	}, {
+		"value": "Hazel"
+	}, {
+		"value": "Hornbeam"
+	}, {
+		"value": "Horse chestnut"
+	}, {
+		"value": "Lime"
+	}, {
+		"value": "London Plane"
+	}, {
+		"value": "Other"
+	}]
+}
+```
+
+Image
+```
+
+```
+
+Audio 
+```
+
+```
+
+Warning
+```
+```
+
