@@ -128,6 +128,7 @@ Example:
     "persistent": true,
     "properties": {
     }
+}
 ```
 
 ### Property
@@ -160,7 +161,9 @@ Text:
 
 Textarea:
 ```
-
+"properties": {
+    "placeholder": "(management actions, policy changes etc). Description and importance."
+}
 ```
 
 Range: 
@@ -285,15 +288,25 @@ Select:
 
 Image
 ```
+"properties": {
+    "los": false,
+    "multi-image": true,
 
+}
 ```
 
-Audio 
-```
-
-```
 
 Warning
 ```
+"properties": {
+    "placeholder": "Trees and woodland in the UK are generally safe places, but you should take care."
+}
+```
+
+Decision Tree
+```
+"properties": {
+    "filename": "decision-tree.json"
+}
 ```
 
