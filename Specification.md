@@ -9,3 +9,19 @@ This is the Survey Format that is compliant with COBWEB and Crowd Survey project
 | recordLayout | object | false | |
 | layout | object | false | |
 | fields | object | true | |
+
+Example: 
+```
+{
+    "title": "My title",
+    "geoms": <geoms>,
+    "recordLayout": <recordLayout>,
+    "layout": <layout>,
+    "fields": <fields>
+}
+```
+
+### Geoms
+| Name | Type | Mandatory | Notes |
+| :---- | :---- | :---- | :---- |
+| geoms | array | true | The values are [point|line|polygon|bbox] |
