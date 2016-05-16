@@ -145,6 +145,7 @@ Each field needs some extra properties that are different depending on the field
 | prefix | string | false | It's used by text and is the default base name for records |
 | placeholder | string | false | Used by text and textarea |
 | max-chars | integer | false | Used by text, limitation of chars on the field |
+| visibility | object | false | Make this field visible when a previous answer has been selected. |
 
 Examples:
 
