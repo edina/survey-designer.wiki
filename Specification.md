@@ -133,6 +133,7 @@ Example:
 ### Property
 
 Each field needs some extra properties that are different depending on the field type.
+
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
 | other | boolean | true | Used by radio, checkbox. For having extra option other that is editable |
