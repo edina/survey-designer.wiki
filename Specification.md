@@ -5,10 +5,10 @@ This is the Survey Format that is compliant with COBWEB and Crowd Survey project
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
 | title | string | true | The title of the form |
-| geoms | array | true |  |
-| recordLayout | object | false | |
-| layout | object | false | |
-| fields | object | true | |
+| [geoms](#geoms) | array | true |  |
+| [recordLayout](#record-layout) | object | false | |
+| [layout](#layout) | object | false | |
+| [fields](#fields) | object | true | |
 
 Example: 
 ```
@@ -116,7 +116,7 @@ Example:
 | label | string | true | question of the survey |
 | required | boolean | true | required or not field |
 | persistent | boolean | true | use previous values as default ones |
-| properties | object | true | |
+| [properties](#property) | object | true | |
 
 Example:
 ```
@@ -147,6 +147,9 @@ Each field needs some extra properties that are different depending on the field
 | placeholder | string | false | Used by text and textarea |
 | max-chars | integer | false | Used by text, limitation of chars on the field |
 | visibility | object | false | Make this field visible when a previous answer has been selected. |
+| blur-threshold | integer | false |  |
+| los | boolean | false |  |
+| multi-image | boolean | false |  |
 
 Examples:
 
