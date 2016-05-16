@@ -22,6 +22,7 @@ Example:
 ```
 
 ### Geoms
+
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
 | geoms | array | true | The values are point, line, polygon, bbox |
@@ -34,4 +35,33 @@ Example
         "bbox"
     ]
 }
+```
+
+### Record-layout
+It is responsible for choosing which fields to be included on the records list in the mobile app e.g. text only or text and image or text description and image etc.
+
+| Name | Type | Mandatory | Notes |
+| :---- | :---- | :---- | :---- |
+| headers | array | true | It can be empty or have the ids of the fields |
+
+Example
+```
+ "recordLayout": {
+     "headers": ["text-1", "image-1"]
+ }
+```
+
+### Layout
+
+It is responsible for configuring which fields are on which sections. The plan is each section to be on different page.
+
+| Name | Type | Mandatory | Notes |
+| :---- | :---- | :---- | :---- |
+| elements | array | true | It can be empty or having objects|
+
+```
+"layout": {
+    "elements": [<section>, <section>]
+}
+
 ```
