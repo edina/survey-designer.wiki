@@ -24,4 +24,4 @@ Example:
 ### Geoms
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
-| geoms | array | true | The values are [point|line|polygon|bbox] |
+| geoms | array | true | The values are point,line,polygon,bbox |
