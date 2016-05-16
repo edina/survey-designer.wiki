@@ -99,7 +99,7 @@ Example:
 It is responsible for configuring all the fields that are part of this survey.
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
-| [fields](#user-content-field) | array | true | an array of fields |
+| [fields](#field) | array | true | an array of fields |
 
 Example:
 ```
