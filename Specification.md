@@ -135,21 +135,21 @@ Example:
 
 Each field needs some extra properties that are different depending on the field type.
 
-| Name | Type | Mandatory | Notes |
-| :---- | :---- | :---- | :---- |
-| other | boolean | true | Used by radio, checkbox. For having extra option other that is editable |
-| options | array | true | It applies for checkbox, radio, select and it's the options for them  |
-| filename | string | true | It's used by decion-tree field |
-| step | integer | true | It's used by range |
-| min | integer | true | It's used by range |
-| max | integer | true | It's used by range |
-| prefix | string | false | It's used by text and is the default base name for records |
-| placeholder | string | false | Used by text and textarea |
-| max-chars | integer | false | Used by text, limitation of chars on the field |
-| visibility | object | false | Make this field visible when a previous answer has been selected. |
-| blur-threshold | integer | false |  |
-| los | boolean | false |  |
-| multi-image | boolean | false |  |
+| Name | Type | Mandatory | Control Type | Notes |
+| :---- | :---- | :---- | :---- | :---- |
+| other | boolean | true | Checkbox, Radio | Used by radio, checkbox. |
+| options | array | true | Checkbox, Radio, Select |  |
+| filename | string | true | Decision Tree | |
+| step | integer | true | Range | |
+| min | integer | true | Range | |
+| max | integer | true | Range | |
+| prefix | string | false | Text |It is the default base name for records |
+| placeholder | string | false | Text, Textarea | |
+| max-chars | integer | false | Text | Limitation of chars on the field |
+| visibility | object | false | By all | Make this field visible when a previous answer has been selected. |
+| blur-threshold | integer | false | Image | |
+| los | boolean | false | Image |  |
+| multi-image | boolean | false | Image |  |
 
 Examples:
 
