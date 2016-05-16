@@ -65,3 +65,31 @@ It is responsible for configuring which fields are on which sections. The plan i
 }
 
 ```
+
+### Section
+
+
+| Name | Type | Mandatory | Notes |
+| :---- | :---- | :---- | :---- |
+| type | string | true | values: section |
+| id | string | true | |
+| title | string | true | |
+| fields | array | true | including the fields that belong to this section|
+
+Example: 
+
+```
+{
+    "type": "section",
+    "id": "section-1",
+    "title": "A. Start surveying",
+    "fields": [
+        "text-1",
+        "radio-1",
+        "radio-2",
+        "radio-3",
+        "radio-4",
+        "radio-5"
+    ]
+}
+```
