@@ -97,6 +97,10 @@ What needs to be added is a .env file inside config directory that will define i
 development
 ```
 
+### Install PCAPI
+
+An instance of [PCAPI](https://github.com/cobweb-eu/pcapi) needs to be installed in order to be used by the dev environment. If you run a development version of the PCAPI then your development configuration file is ready. If you want to run a PCAPI instance behind apache then you need to replace the baseUrl of the configuration file to be the new one.
+
 ### Run Server
 
 Final step is to run the server and check the application on the browser.
