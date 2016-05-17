@@ -1,4 +1,4 @@
-This is the Survey Format that is compliant with COBWEB and Crowd Survey project. It is a JSON based format. 
+This documents the JSON based survey format that is compliant with COBWEB and Crowd Survey project.
 
 ### Survey
 
