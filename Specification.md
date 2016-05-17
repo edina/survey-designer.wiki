@@ -6,8 +6,8 @@ This documents the JSON based survey format that is compliant with COBWEB and Cr
 | :---- | :---- | :---- | :---- |
 | title | string | true | The title of the form |
 | [geoms](#geoms) | array | true | Supported geometries |
-| [recordLayout](#record-layout) | object | false | Fields to be displayed in records list. *Partially implemented*. Currently this defines which field is used as record title in records list. |
-| [layout](#layout) | object | false | Pages and sections in record edit workflow. *Not implemented*. |
+| [recordLayout](#record-layout) | object | false | Fields to be displayed in records list. **Partially implemented**. Currently this defines which field is used as record title in records list. |
+| [layout](#layout) | object | false | Pages and sections in record edit workflow. **Not implemented**. |
 | [fields](#fields) | object | true | Fields to be populated in record |
 
 Example: 
@@ -22,10 +22,11 @@ Example:
 ```
 
 ### Geoms
+Supported geometries in record.
 
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
-| geoms | array | true | The values are point, line, polygon, bbox |
+| geoms | array | true | The supported values are point, line, polygon, bbox |
 
 Example
 ```
@@ -38,7 +39,7 @@ Example
 ```
 
 ### Record-layout
-It is responsible for choosing which fields to be included on the records list in the mobile app e.g. text only or text and image or text description and image etc.
+Defines which fields to be included on the records list in the mobile app e.g. text only or text and image or text description and image etc. **Partially implemented**. Currently this defines which field is used as record title in records list.
 
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
@@ -52,12 +53,11 @@ Example
 ```
 
 ### Layout
-
-It is responsible for configuring which fields are on which sections. The plan is each section to be on different page.
+Pages and sections in record edit workflow. **Not yet implemented**
 
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
-| elements | array | true | It can be empty or having objects|
+| elements | array | true | |
 
 ```
 "layout": {
@@ -67,11 +67,11 @@ It is responsible for configuring which fields are on which sections. The plan i
 ```
 
 ### Section
-
+Defines fields in a record page edit.
 
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
-| type | string | true | values: section |
+| type | string | true | values: section (is this necessary?) |
 | id | string | true | |
 | title | string | true | |
 | fields | array | true | including the fields that belong to this section|
@@ -95,8 +95,7 @@ Example:
 ```
 
 ### Fields
-
-It is responsible for configuring all the fields that are part of this survey.
+Defines all fields that are part of the survey.
 
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
@@ -108,12 +107,13 @@ Example:
 ```
 
 ### Field
+Defines a single control in the survey.
 
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
 | id | string | true | |
 | type | string | true | values: text, textarea, radio, checkbox, select, image, dtree, audio, warning |
-| label | string | true | question of the survey |
+| label | string | true | Description or question of the survey |
 | required | boolean | true | required or not field |
 | persistent | boolean | true | use previous values as default ones |
 | [properties](#property) | object | true | |
@@ -132,7 +132,6 @@ Example:
 ```
 
 ### Property
-
 Each field needs some extra properties that are different depending on the field type.
 
 | Name | Type | Mandatory | Control Type | Notes |
