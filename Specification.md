@@ -150,9 +150,9 @@ Each field needs some extra properties that are different depending on the field
 | los | boolean | false | Image | enable line of sight check |
 | multi-image | boolean | false | Image | Can multiple images be associated with a record? |
 
-Examples:
+####Examples:
 
-Text:
+#####Text:
 ```
 "properties": {
     "prefix": "record",
@@ -161,14 +161,14 @@ Text:
 }
 ```
 
-Textarea:
+#####Textarea:
 ```
 "properties": {
     "placeholder": "(management actions, policy changes etc). Description and importance."
 }
 ```
 
-Range: 
+#####Range: 
 ```
 "properties": {
     "step": "0.1",
@@ -177,8 +177,7 @@ Range:
 }
 ```
 
-
-Radio:
+#####Radio:
 ```
 "properties": {
 	"other": true,
@@ -231,7 +230,7 @@ Radio:
 }
 ```
 
-Checkbox:
+#####Checkbox:
 ```
 "properties": {
 	"other": false,
@@ -259,7 +258,7 @@ Checkbox:
 }
 ```
 
-Select:
+#####Select:
 ```
 "properties": {
 	"options": [{
@@ -288,7 +287,7 @@ Select:
 }
 ```
 
-Image
+#####Image
 ```
 "properties": {
     "los": false,
@@ -297,15 +296,14 @@ Image
 }
 ```
 
-
-Warning
+#####Warning
 ```
 "properties": {
     "placeholder": "Trees and woodland in the UK are generally safe places, but you should take care."
 }
 ```
 
-Decision Tree
+#####Decision Tree
 ```
 "properties": {
     "filename": "decision-tree.json"
