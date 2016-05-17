@@ -6,8 +6,8 @@ This documents the JSON based survey format that is compliant with COBWEB and Cr
 | :---- | :---- | :---- | :---- |
 | title | string | true | The title of the form |
 | [geoms](#geoms) | array | true | Supported geometries |
-| [recordLayout](#record-layout) | object | false | Fields to be displayed in records list. Partially implemented. Currently this defines which field is used as record title in records list. |
-| [layout](#layout) | object | false | Pages and sections in record edit workflow. Not implemented. |
+| [recordLayout](#record-layout) | object | false | Fields to be displayed in records list. *Partially implemented*. Currently this defines which field is used as record title in records list. |
+| [layout](#layout) | object | false | Pages and sections in record edit workflow. *Not implemented*. |
 | [fields](#fields) | object | true | Fields to be populated in record |
 
 Example: 
