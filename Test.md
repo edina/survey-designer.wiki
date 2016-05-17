@@ -22,5 +22,5 @@ $ java -jar <path/to/selenium/selenium-server-standalone-x.xx.x.jar
 
 run tests:
 ```
-$ ./nightwatch --test test/e2e/surveyDesigner/create_survey.js
+$ ./scripts/nightwatch --test test/e2e/surveyDesigner/create_survey.js
 ```
