@@ -144,10 +144,10 @@ Each field needs some extra properties that are different depending on the field
 | max | integer | true | Range | |
 | prefix | string | false | Text | the default base name for records |
 | placeholder | string | false | Text, Textarea | |
-| max-chars | integer | false | Text | Limitation of chars on the field |
+| max-chars | integer | false | Text | maximum number of characters in a field |
 | [visibility](#visibility) | object | false | By all | Make this field visible when a previous answer has been selected. |
 | blur | integer | false | Image | The blur check threshold value for image sharpness, the higher the value the sharper the image. If 0 blur check is not performed. |
-| los | boolean | false | Image |  |
+| los | boolean | false | Image | enable line of sight check |
 | multi-image | boolean | false | Image | Can multiple images be associated with a record? |
 
 Examples:
