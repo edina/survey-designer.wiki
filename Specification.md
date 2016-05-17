@@ -113,7 +113,7 @@ Defines a single control in the survey.
 | :---- | :---- | :---- | :---- |
 | id | string | true | |
 | type | string | true | values: text, textarea, radio, checkbox, select, image, dtree, audio, warning |
-| label | string | true | Description or question of the survey |
+| label | string | true | description or question of the survey |
 | required | boolean | true | required or not field |
 | persistent | boolean | true | use previous values as default ones |
 | [properties](#property) | object | true | |
@@ -142,11 +142,11 @@ Each field needs some extra properties that are different depending on the field
 | step | integer | true | Range | |
 | min | integer | true | Range | |
 | max | integer | true | Range | |
-| prefix | string | false | Text |It is the default base name for records |
+| prefix | string | false | Text | the default base name for records |
 | placeholder | string | false | Text, Textarea | |
 | max-chars | integer | false | Text | Limitation of chars on the field |
 | [visibility](#visibility) | object | false | By all | Make this field visible when a previous answer has been selected. |
-| blur | integer | false | Image | 0-9999 |
+| blur | integer | false | Image | The blur check threshold value for image sharpness, the higher the value the sharper the image. If 0 blur check is not performed. |
 | los | boolean | false | Image |  |
 | multi-image | boolean | false | Image |  |
 
@@ -313,7 +313,8 @@ Decision Tree
 ```
 
 ### Visibility
-It defines that the field that includes visibility object is hidden and it becomes visible only when a certain options is selected. The fields that can be selected are Range, Checkbox, Radio, Select. The comparators are:
+This field will become visble when a certain criteria is met
+ The fields that can be selected are Range, Checkbox, Radio, Select. The comparators are:
 * equal
 * notEqual
 * greaterThan
