@@ -92,6 +92,11 @@ The fields that need to be filled in are:
 * **userid**: is the uuid of the logged in users. In case of COBWEB the uuid is the same and the authentication system is the one responsible to store the data on the right place.
 * **fields**: are the fields that SD can generate. gps and help have not been implemented yet.
 
+What needs to be added is a .env file inside config directory that will define if the app should be served on dev or production level:
+```
+development
+```
+
 ### Run Server
 
 Final step is to run the server and check the application on the browser.
