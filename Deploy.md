@@ -6,6 +6,16 @@ The [.release.json](https://github.com/edina/survey-designer/blob/master/.releas
 "pkgFiles": ["package.json"],
 ```
 
+
+### Build:
+
+Create the main.js, main.js.map files by bundling them
+```
+$ npm run bundle
+```
+
+This script is included on the released one.
+
 ### Release
 The [command](https://github.com/edina/survey-designer/blob/master/package.json#L8) for releasing SD is:
 ```
@@ -18,12 +28,3 @@ There are three increment types: patch,  minor and major, the default is patch (
 $ npm run release -- minor
 $ npm run release -- major
 ```
-
-### Deploy:
-
-Create the dist files by bundling them
-```
-$ npm run bundle
-```
-
-This script is included on the release one.
