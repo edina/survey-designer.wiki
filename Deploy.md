@@ -3,7 +3,7 @@ This guide outlines the Survey Designer release procedure.
 ### Config
 The [.release.json](https://github.com/edina/survey-designer/blob/master/.release.json) configuration file defines which files need to be incremented and how. The files that are incremented are defined by:
 ```
-"pkgFiles": ["package.json","bower.json"],
+"pkgFiles": ["package.json"],
 ```
 
 ### Release
@@ -25,3 +25,5 @@ Create the dist files by bundling them
 ```
 $ npm run bundle
 ```
+
+This script is included on the release one.
