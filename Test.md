@@ -13,7 +13,7 @@ $ npm run test
 ```
 
 ### E2E Tests
-To execute end to end tests, ensure a running [pcapi](https://github.com/edina/survey-designer/wiki/Development-Environment#user-content-install-pcapi) and [SD server](https://github.com/edina/survey-designer/wiki/Development-Environment#user-content-run-server). If you want to do that locally make sure that the application is [deployed](https://github.com/edina/survey-designer/wiki/deploy#deploy). To start [selenium](http://nightwatchjs.org/guide#running-the-selenium-server) server do:
+To execute end to end tests, ensure a running [pcapi](https://github.com/edina/survey-designer/wiki/Development-Environment#user-content-install-pcapi) and [SD server](https://github.com/edina/survey-designer/wiki/Development-Environment#user-content-run-server). If you want to do that locally make sure that the application is [deployed](https://github.com/edina/survey-designer/wiki/Deploy#build). To start [selenium](http://nightwatchjs.org/guide#running-the-selenium-server) server do:
 
 ```
 $ java -jar <path/to/selenium/selenium-server-standalone-x.xx.x.jar
