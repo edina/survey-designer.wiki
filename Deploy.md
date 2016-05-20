@@ -6,15 +6,12 @@ The [.release.json](https://github.com/edina/survey-designer/blob/master/.releas
 "pkgFiles": ["package.json"],
 ```
 
-
 ### Build:
 
-Create the main.js, main.js.map files by bundling them
+Generate a js bundle. Note: this not necessary if running `npm run release`.
 ```
 $ npm run bundle
 ```
-
-This script is included on the released one.
 
 ### Release
 The [command](https://github.com/edina/survey-designer/blob/master/package.json#L8) for releasing SD is:
