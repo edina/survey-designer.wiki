@@ -22,7 +22,7 @@ $ nvm alias default v4.0
 A few libraries are needed to be installed on npm globally
 
 ```
-$ npm -g install jspm phantomjs http-server
+$ npm -g install jspm phantomjs
 ```
 
 * [jspm] (http://jspm.io/): is a package manager, needed for installing all the es6 libraries
@@ -92,10 +92,6 @@ The fields that need to be filled in are:
 * **userid**: is the uuid of the logged in users. In case of COBWEB the uuid is the same and the authentication system is the one responsible to store the data on the right place.
 * **fields**: are the fields that SD can generate. gps and help have not been implemented yet.
 
-What needs to be added is a .env file inside config directory that will define if the app should be served on dev or production level:
-```
-development
-```
 
 ### Install PCAPI
 
@@ -106,7 +102,7 @@ An instance of [PCAPI](https://github.com/cobweb-eu/pcapi) needs to be installed
 Final step is to run the server and check the application on the browser.
 
 ```
-$ http-server
+$ npm run serveit
 ```
 
 The application can be accessed by this url [http://localhost:8080/#survey-designer](http://localhost:8080/#survey-designer)
