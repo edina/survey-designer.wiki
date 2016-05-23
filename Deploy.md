@@ -14,7 +14,7 @@ $ npm run bundle
 ```
 
 ### Release
-The [command](https://github.com/edina/survey-designer/blob/master/package.json#L8) for releasing SD is:
+The [command](https://github.com/edina/survey-designer/blob/master/package.json#L9) for releasing SD is:
 ```
 $ npm run release
 ```
