@@ -105,5 +105,5 @@ Final step is to run the server and check the application on the browser.
 $ npm run serveit
 ```
 
-The application can be accessed by this url [http://localhost:8080/#survey-designer](http://localhost:8080/#survey-designer)
+This script is updating the .env to be in development mode. The application can be accessed by this url [http://localhost:8080/#survey-designer](http://localhost:8080/#survey-designer)
 
