@@ -112,7 +112,7 @@ Defines a single control in the survey.
 | Name | Type | Mandatory | Notes |
 | :---- | :---- | :---- | :---- |
 | id | string | true | |
-| type | string | true | values: text, textarea, radio, checkbox, select, image, dtree, audio, warning |
+| type | string | true | values: text, textarea, radio, checkbox, select, image, dtree, audio, warning, static-image |
 | label | string | true | description or question of the survey |
 | required | boolean | true | required or not field |
 | persistent | boolean | true | use previous values as default ones |
@@ -149,7 +149,7 @@ Each field needs some extra properties that are different depending on the field
 | blur | integer | false | Image | The blur check threshold value for image sharpness, the higher the value the sharper the image. If 0 blur check is not performed. |
 | los | boolean | false | Image | enable line of sight check |
 | multi-image | boolean | false | Image | Can multiple images be associated with a record? |
-
+| caption | string | false | static-image | Defines the image that the type displays |
 ####Examples:
 
 #####Text:
@@ -307,6 +307,14 @@ Each field needs some extra properties that are different depending on the field
 ```
 "properties": {
     "filename": "decision-tree.json"
+}
+```
+
+#####static-image
+```
+"properties": {
+    "imageCaption": {"src": "cats_on_wall.jpg"},
+    "caption": "This is the caption"
 }
 ```
 
