@@ -27,18 +27,30 @@ $ npm run release -- major
 ```
 
 ### Manual deployment
-1. On the machine where this repo is located type:
+* On the machine where this repo is located type:
 ```
 $ scp -i filename.pem -r dist/ user@host:survey-designer
 ```
 where filename.pem is the identity file, user the username and host the address where this repository is running.
 
-2. Connect to host
+* Connect to host
 ```
 $ ssh -i filename.pem -r user@host
 ```
-3. Change to the survey-designer directory
+* Change to the survey-designer directory
 ```
 $ cd survey-designer
+```
+* Rename dist directory to the VERSION_NUMBER (see version key from package.json)
+```
+$ mv dist VERSION_NUMBER
+```
+* Create a symbolic link to the new version
+```
+$ ln -s VERSION_NUMBER currentnew
+```
+* Rename current symbolic link to the new version
+```
+$ mv -T currentnew current
 ```
  
