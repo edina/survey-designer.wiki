@@ -25,3 +25,12 @@ There are three increment types: patch,  minor and major, the default is patch (
 $ npm run release -- minor
 $ npm run release -- major
 ```
+
+### Manual deployment
+* On the machine where this repo is located type:
+```
+$ scp -i filename.pem -r dist/ user@host:survey-designer
+```
+where filename.pem is the identity file, user the username and host the address where this repository is running.
+
+*  
