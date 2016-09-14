@@ -149,6 +149,7 @@ Each field needs some extra properties that are different depending on the field
 | blur | integer | false | Image | The blur check threshold value for image sharpness, the higher the value the sharper the image. If 0 blur check is not performed. |
 | los | boolean | false | Image | enable line of sight check |
 | multi-image | boolean | false | Image | Can multiple images be associated with a record? |
+| image-caption | {src: <string>} | false | Textarea, Static Image | Defines an object with a relative path to an image through src
 | caption | string | false | static-image | Defines the image that the type displays |
 ####Examples:
 
