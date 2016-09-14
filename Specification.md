@@ -150,7 +150,7 @@ Each field needs some extra properties that are different depending on the field
 | los | boolean | false | Image | enable line of sight check |
 | multi-image | boolean | false | Image | Can multiple images be associated with a record? |
 | image-caption | {src: `string` } | false | Textarea, Static Image | Defines an object with a relative path to an image through src
-| caption | string | false | static-image | Defines the image that the type displays |
+| caption | string | false | static-image | Describes the image that the type displays |
 ####Examples:
 
 #####Text:
@@ -311,7 +311,8 @@ Each field needs some extra properties that are different depending on the field
 }
 ```
 
-#####static-image
+#####Static image
+Static image type describes a label, an image and its description. This type may be useful for defining information questions with an image.
 ```
 "properties": {
     "imageCaption": {"src": "cats_on_wall.jpg"},
