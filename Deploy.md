@@ -29,7 +29,7 @@ $ npm run release -- major
 ### Manual deployment
 * On the machine where this repo is located type:
 ```
-$ ssh -i filename.pem pcapi@catwatch.edina.ac.uk "mkdir -p ~/survey-designer/x.x.x" && scp -r -i filename.pem dist/* pcapi@catwatch.edina.ac.uk:~/survey-designer/x.x.x
+$ ssh -i filename.pem pcapi@catwatch.edina.ac.uk "mkdir -p ~/survey-designer/x.x.x" && scp -r -i filename.pem dist/* username@host:~/survey-designer/x.x.x
 ```
 where filename.pem is the identity file, user the username, host the address where this repository is running and x.x.x the version number of the app to release
 
