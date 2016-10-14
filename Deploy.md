@@ -29,9 +29,9 @@ $ npm run release -- major
 ### Manual deployment
 * On the machine where this repo is located type:
 ```
-$ scp -i filename.pem -r dist/ user@host:survey-designer
+$ ssh -i filename.pem pcapi@catwatch.edina.ac.uk "mkdir -p ~/survey-designer/x.x.x" && scp -r -i filename.pem dist/* pcapi@catwatch.edina.ac.uk:~/survey-designer/x.x.x
 ```
-where filename.pem is the identity file, user the username and host the address where this repository is running.
+where filename.pem is the identity file, user the username, host the address where this repository is running and x.x.x the version number of the app to release
 
 * Connect to host
 ```
@@ -41,13 +41,9 @@ $ ssh -i filename.pem -r user@host
 ```
 $ cd survey-designer
 ```
-* Rename dist directory to the VERSION_NUMBER (see version key from package.json)
+* Create a symbolic link to the new version (e.g. x.x.x)
 ```
-$ mv dist VERSION_NUMBER
-```
-* Create a symbolic link to the new version
-```
-$ ln -s VERSION_NUMBER currentnew
+$ ln -s x.x.x currentnew
 ```
 * Rename current symbolic link to the new version
 ```
