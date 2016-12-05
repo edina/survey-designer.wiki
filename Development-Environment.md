@@ -79,21 +79,6 @@ The fields that need to be filled in are:
 * **userid**: is the uuid of the logged in users. In case of COBWEB the uuid is the same and the authentication system is the one responsible to store the data on the right place.
 * **fields**: are the fields that SD can generate. gps and help have not been implemented yet.
 
-### Alternative Installation with Docker
-
-The Survey Designer can be deployed using Docker:
-
-```
-docker build -t survey-designer https://raw.githubusercontent.com/edina/survey-designer/master/docker/Dockerfile
-docker run -d -p 80:80 survey-designer /usr/sbin/apache2ctl -D FOREGROUND
-```
-
-By default the Survey Designer connects to a PCAPI at 0.0.0.0:8080, to connect to different PCAPI use the build-arg `pcapi_host`, e.g:
-
-```
-docker build -t survey-designer --build-arg pcapi_host="myhost:1111\/pcapi"  https://raw.githubusercontent.com/edina/survey-designer/master/docker/Dockerfile
-```
-
 ### Install PCAPI
 
 An instance of [PCAPI](https://github.com/cobweb-eu/pcapi) needs to be installed in order to be used by the dev environment. If you run a development version of the PCAPI then your development configuration file is ready. If you want to run a PCAPI instance behind apache then you need to replace the baseUrl of the configuration file to be the new one.
@@ -108,3 +93,17 @@ $ npm run serveit
 
 This script is updating the .env to be in development mode. The application can be accessed by this url [http://localhost:8080/#survey-designer](http://localhost:8080/#survey-designer)
 
+### Alternative Installation with Docker
+
+The Survey Designer can be deployed using Docker:
+
+```
+docker build -t survey-designer https://raw.githubusercontent.com/edina/survey-designer/master/docker/Dockerfile
+docker run -d -p 80:80 survey-designer /usr/sbin/apache2ctl -D FOREGROUND
+```
+
+By default the Survey Designer connects to a PCAPI at 0.0.0.0:8080, to connect to different PCAPI use the build-arg `pcapi_host`, e.g:
+
+```
+docker build -t survey-designer --build-arg pcapi_host="myhost:1111\/pcapi"  https://raw.githubusercontent.com/edina/survey-designer/master/docker/Dockerfile
+```
